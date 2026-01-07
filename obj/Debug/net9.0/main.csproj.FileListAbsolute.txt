@@ -1,0 +1,14 @@
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\bin\Debug\net9.0\main.exe
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\bin\Debug\net9.0\main.deps.json
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\bin\Debug\net9.0\main.runtimeconfig.json
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\bin\Debug\net9.0\main.dll
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\bin\Debug\net9.0\main.pdb
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\obj\Debug\net9.0\main.GeneratedMSBuildEditorConfig.editorconfig
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\obj\Debug\net9.0\main.AssemblyInfoInputs.cache
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\obj\Debug\net9.0\main.AssemblyInfo.cs
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\obj\Debug\net9.0\main.csproj.CoreCompileInputs.cache
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\obj\Debug\net9.0\main.dll
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\obj\Debug\net9.0\refint\main.dll
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\obj\Debug\net9.0\main.pdb
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\obj\Debug\net9.0\main.genruntimeconfig.cache
+E:\ИЖГТУ\2 курс\2 семестр\ПИ\курсовая\курсовая\main\obj\Debug\net9.0\ref\main.dll
