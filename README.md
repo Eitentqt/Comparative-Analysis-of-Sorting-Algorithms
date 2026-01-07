@@ -1,0 +1,3 @@
+- Implemented and benchmarked multiple sorting algorithms (QuickSort, MergeSort, BubbleSort, InsertionSort) in C#.
+- Conducted performance analysis measuring time complexity, memory usage, and efficiency across various dataset sizes (10³–10⁶ elements).
+- Generated detailed comparison charts and reports demonstrating optimal algorithm selection based on data characteristics and real-world applications.
